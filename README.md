@@ -1,24 +1,22 @@
-# CareSpend Android app project
+# CareSpend Android App
 
-This is a native Android Studio project for CareSpend. It is a pilot/demo app using simulated money only.
+Native Android pilot/demo for the CareSpend concept.
 
-## Build an APK
-Open this folder in Android Studio, let Gradle sync, then choose:
-Build > Build Bundle(s) / APK(s) > Build APK(s).
-
-Android Studio will create the debug APK under:
-app/build/outputs/apk/debug/
-
-The official Android build system uses Gradle/Android Gradle Plugin to compile and package APKs. Release distribution requires signing; do not use the demo/debug build for production financial data.
-
-## Demo
-- Young Person App
+Includes:
+- Young Person money dashboard
+- Simulated balance and savings
+- Savings transfer demo
+- Recent activity
 - Manager Portal
-- Simulated balance/savings
-- Incentive progress
-- Activity
-- Manager payment demo
-- Audit trail
+- Audit-trail view
 
-## Not production
-No real banking, card issuing, payment processing, child data, or safeguarding decisions are connected.
+This is a demonstration using simulated money only. It does not connect to a bank,
+issue cards, process real payments, store real child data, or make safeguarding decisions.
+
+Open the project in Android Studio, sync Gradle, then:
+Build → Build Bundle(s) / APK(s) → Build APK(s)
+
+The debug APK will be under:
+app/build/outputs/apk/debug/app-debug.apk
+
+Configured for Java 17, Android Gradle Plugin 8.13.0 and Kotlin 2.2.20.
